@@ -11624,23 +11624,7 @@ DEVELOPER SAAIL AHMED
     CommonMsgBoxMgr.Show(4, title, content, nil)
 end)
 
-pcall(function()
-    local CommonMsgBoxMgr = require("client.slua.logic.common.logic_common_msg_box")
-    
-    local title = "FORMULA HAX"
-    local content = [[
-Important Notice:
-GO TO GAME SETTING YOU FIND ALL HAX FEAUTURES
-SKINS Suit
-SKINS Weapon
-UNlimited uc 
-spins
-pet unlock 
-many more
-]]
-    
-    CommonMsgBoxMgr.Show(4, title, content, nil)
-end)
+
 
 
 -- Check if timer module is available
